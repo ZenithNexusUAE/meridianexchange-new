@@ -191,14 +191,14 @@ window.MERIDIAN_SPEAKERS = [
     image: "./images/Eng. Sameh Hablas.png",
     linkedin: "https://www.linkedin.com/in/samehhablas/",
   },
-  {
-    name: "Maryam Al Mansoori",
-    role: "HEAD OF CAPACITY BUILDING",
-    organization:
-      "Ministry of State Office of AI, Digital Economy & Remote Work Applications",
-    image: "./images/Maryam Al Mansoori.jpeg",
-    linkedin: "https://www.linkedin.com/in/maryam-al-mansoori/",
-  },
+  // {
+  //   name: "Maryam Al Mansoori",
+  //   role: "HEAD OF CAPACITY BUILDING",
+  //   organization:
+  //     "Ministry of State Office of AI, Digital Economy & Remote Work Applications",
+  //   image: "./images/Maryam Al Mansoori.jpeg",
+  //   linkedin: "https://www.linkedin.com/in/maryam-al-mansoori/",
+  // },
   {
     name: "Khulood Abdulrahman Alawadhi",
     role: "DIRECTOR - ADVANCED TECHNOLOGY SERVICES",
