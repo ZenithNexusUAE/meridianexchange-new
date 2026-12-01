@@ -185,11 +185,11 @@ window.MERIDIAN_SPEAKERS = [
     linkedin: "https://www.linkedin.com/in/anasnajdawi/?locale=ar",
   },
   {
-    name: "Eng. Sameh Hahlias",
+    name: "Eng. Sameh Hablas",
     role: "CEO / FOUNDER / AI ADVISOR · MODERATOR",
     organization: "American Plus",
     image: "./images/Eng. Sameh Hablas.png",
-    linkedin: "https://www.linkedin.com/in/samehhahlias/",
+    linkedin: "https://www.linkedin.com/in/samehhablas/",
   },
   {
     name: "Maryam Al Mansoori",
