@@ -218,7 +218,7 @@ window.MERIDIAN_SPEAKERS = [
     role: "DIRECTOR OF FACILITIES MANAGEMENT & ADMINISTRATION",
     organization: "Dubai Holding",
     image: "./images/Adel Meridian.jpg",
-    linkedin: "https://www.linkedin.com/in/adel-miran-09802835/",
+    linkedin: "https://www.linkedin.com/in/adel-miran-08902835/",
   },
 
   {
